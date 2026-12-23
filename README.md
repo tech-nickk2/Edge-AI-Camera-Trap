@@ -6,7 +6,10 @@ vehicles: MegaDetector brought to the edge.
 <img width="4000" height="3000" alt="20261022_170153" src="https://github.com/user-attachments/assets/5c8932a7-f451-4783-ac28-ef18c68c4e9f" />
 
 
-Full write-up: [Hackster.io article](<HACKSTER LINK>)
+<!-- Full write-up: [Hackster.io article](<HACKSTER LINK>) -->
+
+Link to the Edge Impulse Project(Detector): [Edge Impulse](<https://studio.edgeimpulse.com/studio/1119962>)
+Link to the Edge Impulse Project(Species Classifier): [Edge Impulse](<https://studio.edgeimpulse.com/studio/1121401>)
 
 ---
 
