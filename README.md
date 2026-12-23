@@ -8,8 +8,9 @@ vehicles: MegaDetector brought to the edge.
 
 <!-- Full write-up: [Hackster.io article](<HACKSTER LINK>) -->
 
-Link to the Edge Impulse Project(Detector): [Edge Impulse](<https://studio.edgeimpulse.com/studio/1119962>)
-Link to the Edge Impulse Project(Species Classifier): [Edge Impulse](<https://studio.edgeimpulse.com/studio/1121401>)
+Link to the Edge Impulse Project(Detector): [Detector](<https://studio.edgeimpulse.com/studio/1119962>)
+
+Link to the Edge Impulse Project(Species Classifier): [Species](<https://studio.edgeimpulse.com/studio/1121401>)
 
 ---
 
